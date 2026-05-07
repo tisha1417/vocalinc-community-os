@@ -1,0 +1,52 @@
+#
+# A basic .gitignore file
+#
+
+# Operating system generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.bak
+*.swo
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+.env.production
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+pip-log.log
+
+# Ruby
+.bundle/
+Gemfile.lock
+
+# Java
+*.class
+
+# C/C++
+*.o
+*.a
+*.so
+*.exe
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
